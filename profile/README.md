@@ -13,6 +13,8 @@ Lecture materials, interactive guides, and hands-on labs for the Data Engineerin
 | 06 | [Data Processing](https://github.com/srh-data-engineering/data-processing) | Interactive HTML guide · one-shot setup script | `git clone https://github.com/srh-data-engineering/data-processing.git` |
 | 07 | [Web Scraping](https://github.com/srh-data-engineering/web-scraping) | Interactive HTML guide · one-shot setup script | `git clone https://github.com/srh-data-engineering/web-scraping.git` |
 | 08 | [Databases](https://github.com/srh-data-engineering/databases) | Interactive HTML guide · Plain Docker commands · Docker Swarm · Python pymongo demos | `git clone https://github.com/srh-data-engineering/databases.git` |
+| 12 | [Wide-Column Databases](https://github.com/srh-data-engineering/wide-column-databases) | Interactive HTML guide · Python venv lab (Redis, HBase, Cassandra, Neo4j) | `git clone https://github.com/srh-data-engineering/wide-column-databases.git` |
+| 13 | [Data Warehouse](https://github.com/srh-data-engineering/data-warehouse) | Interactive HTML guide · Python venv lab (DuckDB · star schema · OLAP queries) | `git clone https://github.com/srh-data-engineering/data-warehouse.git` |
 
 *More topics will be added as the course progresses.*
 
